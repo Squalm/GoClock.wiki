@@ -4,3 +4,4 @@ The most common time control methods are byo-yomi and fischer. You're probably g
 
 You've got to pick an initial time, like 30mins (you can leave the hours and seconds fields blank, the site will assume they're 0s) and a bonus time per move, e.g. 30secs. You're good to go! Submit the timer, and then press begin the game. It should look something like this before you start the timer.
 
+![An example of the clock, just before beginning the game.](https://github.com/Squalm/GoClock/blob/main/Assets/goclockfischerexample.png)
